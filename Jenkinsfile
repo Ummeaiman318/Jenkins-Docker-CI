@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         REGISTRY = "localhost:5000"
-        IMAGE_NAME = "aiman"
+        IMAGE_NAME = "abh-app"
     }
 
     stages {
@@ -15,6 +15,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
+                //change path if required
                 bat 'C:\\Users\\VVCE\\AppData\\Local\\Programs\\Python\\Python312\\python.exe app.py'
             }
         }
